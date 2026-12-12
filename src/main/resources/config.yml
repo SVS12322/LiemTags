@@ -1,0 +1,70 @@
+# ============================================================
+#  LiemTags — cau hinh chung
+# ============================================================
+
+# Dinh dang tag khi hien thi (%tag% trong chat/tablist neu dung)
+# Luu y: tag da bao gom mau; khung nay chi boc them neu can
+tag-format: '%tag%'
+
+# Placeholder chen tag vao chat
+chat:
+  enabled: true
+  # Format: {tag} duoc thay bang tag dang trang bi; de trong neu khong dung
+  format: '{tag}&r {player}&f: {message}'
+
+# Mua bang "score custom" — lay so du tu PlaceholderAPI numeric
+# Ho tro moi plugin score/point: playerpoints, customscore, token...
+score:
+  # Placeholder tra ve so du hien tai
+  balance-placeholder: '%playerpoints_points%'
+  # Cach tru diem khi mua:
+  #   COMMAND  — chay lenh duoi day (dung %player% va %amount%)
+  #   CONSOLE  — nhu COMMAND nhung chay tu console (mac dinh)
+  deduct-mode: COMMAND
+  # Neu plugin khong co lenh tru diem, de trong va dung tinh nang
+  # "pay-placeholder": chi hoat dong khi plugin co the tru qua lenh
+  deduct-command: 'points take %player% %amount%'
+  # Ten hien thi cua tien te nay trong GUI
+  display-name: '&ePoints'
+  # Icon trong GUI
+  icon: GOLD_NUGGET
+
+# Mua bang tien Vault
+money:
+  display-name: '&aXu'
+  icon: GOLD_INGOT
+
+# GUI
+gui:
+  title: '&#47F8FF&l✦ Thẻ Danh Hiệu ✦'
+  rows: 6
+  # Sap xep tag theo thu tu trong tags.yml (true) hoac theo gia (false)
+  sort-by-price: false
+  filler: GRAY_STAINED_GLASS_PANE
+  # Cac o chua tag bat dau tu slot nay
+  content-slots: 45
+
+# Thong bao
+messages:
+  prefix: '&#47F8FF&l[LiemTags] &r'
+  no-permission: '&cBạn không có quyền.'
+  tag-not-found: '&cKhông tìm thấy tag &e%id%&c.'
+  tag-not-owned: '&cBạn chưa sở hữu tag &e%id%&c.'
+  tag-already-owned: '&eBạn đã sở hữu tag này rồi.'
+  tag-equipped: '&aĐã trang bị tag &e%id%&a.'
+  tag-unequipped: '&aĐã gỡ tag ra khỏi danh hiệu.'
+  tag-no-tag: '&7Bạn chưa trang bị tag nào.'
+  cannot-afford-money: '&cBạn không đủ tiền. Cần &e%price%&c.'
+  cannot-afford-score: '&cBạn không đủ điểm. Cần &e%price%&c.'
+  purchase-success: '&aMua tag &e%id%&a thành công!'
+  purchase-success-score: '&aMua tag &e%id%&a bằng &e%amount% %currency%&a!'
+  tag-given: '&aĐã cấp tag &e%id%&a cho &e%player%&a.'
+  tag-taken: '&aĐã thu hồi tag &e%id%&a của &e%player%&a.'
+  tag-set: '&aĐã đặt tag &e%id%&a cho &e%player%&a.'
+  reloaded: '&aĐã tải lại &e%tags%&a tag.'
+  invalid-usage: '&cSai cú pháp. Dùng &e/tags help&c.'
+  gui-click-to-equip: '&aChuột trái: trang bị'
+  gui-click-to-buy: '&eChuột trái: mua tag'
+  gui-equipped: '&#22FF88&l✔ ĐANG TRANG BỊ'
+  gui-owned: '&a✔ Đã sở hữu'
+  gui-locked: '&c✘ Chưa mở khóa'

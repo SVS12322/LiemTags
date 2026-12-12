@@ -1,0 +1,111 @@
+# ============================================================
+#  LiemTags — dinh nghia tag
+#
+#  Moi tag:
+#    display:   van ban hien thi (Legacy &a, &#RRGGBB, MiniMessage, PAPI)
+#    description: mo ta trong GUI (nhieu dong)
+#    icon:      material hien thi trong GUI
+#    permission: neu co -> chi ai co quyen moi dung duoc (khong can mua)
+#    price:
+#      money:   gia mua bang Vault (0 = khong ban bang tien)
+#      score:   gia mua bang score custom (0 = khong ban bang score)
+#    bonuses:   danh sach bonus EcoSkills
+#      - stat: strength
+#        amount: 2
+#        operation: ADD   # ADD | MULTIPLY
+# ============================================================
+
+tags:
+
+  # ---------- Tag mien phi, ai cung co ----------
+  newbie:
+    display: '&7[NEWBIE]'
+    description:
+      - '&7Danh hiệu dành cho người mới.'
+    icon: OAK_SAPLING
+    default: true
+
+  # ---------- Tag mua bang TIEN (Vault) ----------
+  vip:
+    display: '&#FFD700&l[VIP]'
+    description:
+      - '&7Danh hiệu VIP sang trọng.'
+      - '&7Giá: &a100,000 Xu'
+    icon: GOLD_INGOT
+    price:
+      money: 100000
+
+  # ---------- Tag mua bang SCORE custom ----------
+  hunter:
+    display: '&#FF5555&l[HUNTER]'
+    description:
+      - '&7Thợ săn quái vật chuyên nghiệp.'
+      - '&7Giá: &e500 Points'
+    icon: IRON_SWORD
+    price:
+      score: 500
+
+  # ---------- Tag ban CA HAI (nguoi choi chon cach thanh toan) ----------
+  legend:
+    display: '<gradient:#FFD700:#FF5E5E>&l[LEGEND]</gradient>'
+    description:
+      - '&6Danh hiệu huyền thoại.'
+      - '&7Mua bằng &a200,000 Xu &7hoặc &e2,000 Points'
+    icon: NETHER_STAR
+    price:
+      money: 200000
+      score: 2000
+
+  # ---------- Tag chi mo bang permission ----------
+  staff:
+    display: '&c&l[STAFF]'
+    description:
+      - '&7Danh hiệu dành riêng cho staff.'
+    icon: REDSTONE_BLOCK
+    permission: 'liemtags.tag.staff'
+
+  # ---------- Tag co buff EcoSkills ----------
+  warrior:
+    display: '&#FF8A3D&l[WARRIOR]'
+    description:
+      - '&7Danh hiệu chiến binh.'
+      - '&c+2 Strength'
+      - '&c+5 Health'
+    icon: DIAMOND_SWORD
+    price:
+      money: 250000
+      score: 2500
+    bonuses:
+      - stat: strength
+        amount: 2
+        operation: ADD
+      - stat: health
+        amount: 5
+        operation: ADD
+
+  # ---------- Tag buff manh, nhieu chi so ----------
+  champion:
+    display: '<gradient:#47F8FF:#7FE6E6>&l[CHAMPION]</gradient>'
+    description:
+      - '&bDanh hiệu nhà vô địch.'
+      - '&b+10 Strength'
+      - '&b+30 Health'
+      - '&b+5 Defense'
+      - '&b+1.5 Crit Damage'
+    icon: NETHERITE_SWORD
+    price:
+      money: 1000000
+      score: 10000
+    bonuses:
+      - stat: strength
+        amount: 10
+        operation: ADD
+      - stat: health
+        amount: 30
+        operation: ADD
+      - stat: defense
+        amount: 5
+        operation: ADD
+      - stat: crit_damage
+        amount: 1.5
+        operation: ADD

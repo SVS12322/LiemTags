@@ -1,0 +1,30 @@
+name: LiemTags
+version: '${project.version}'
+main: vn.liem.liemtags.LiemTagsPlugin
+api-version: '1.20'
+author: Liem
+description: The danh hieu - GUI, mua da tien te, bonus EcoSkills
+
+softdepend:
+  - Vault
+  - PlaceholderAPI
+  - EcoSkills
+  - eco
+
+commands:
+  tags:
+    description: Mo GUI the danh hieu
+    aliases: [liemtags, tag]
+    usage: /tags [equip|unequip|buy] ...
+  tagsadmin:
+    description: Quan tri LiemTags
+    aliases: [ta]
+    usage: /tagsadmin <give|take|set|reload>
+
+permissions:
+  liemtags.use:
+    description: Dung lenh co ban va mo GUI
+    default: true
+  liemtags.admin:
+    description: Quan tri tag
+    default: op
