@@ -2,6 +2,21 @@
 
 Thẻ danh hiệu cho Paper 1.20.4 – 1.21.x: GUI, mua đa tiền tệ (Vault + score custom), bonus EcoSkills, PlaceholderAPI.
 
+## Y?u c?u
+
+- Paper/Purpur 1.20.4 - 1.21.x
+- Java 21
+- Vault + plugin kinh te
+- EcoSkills (tuy chon)
+- PlaceholderAPI (tuy chon)
+
+## C?i ??t
+
+1. T?i `LiemTags-1.0.0.jar` t? m?c **Releases** (ho?c build ? d??i).
+2. B? v?o th? m?c `plugins/`.
+3. Kh?i ??ng l?i server.
+4. Ch?nh `plugins/LiemTags/config.yml` n?u c?n r?i `/reload confirm`.
+
 ## Tính năng
 
 **Tag & GUI**
